@@ -1,0 +1,7 @@
+# your own values and adoption key
+config.tcl
+!tests/fixtures/config.tcl
+state.txt
+state.bak
+last_cfg.txt
+__pycache__/
